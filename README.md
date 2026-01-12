@@ -1,2 +1,2 @@
-# danielseo.github.io
+# myoungkyuseo.github.io
 personal website
